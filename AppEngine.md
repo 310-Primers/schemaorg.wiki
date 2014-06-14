@@ -22,3 +22,7 @@ Another example, finding paths from subtypes to supertypes:
     for path in GetParentList(tRestaurant, tThing ):
         msg = ', '.join([str(x.id) for x in path ])
         pprint.pprint(msg)
+
+Or 
+
+    pprint.pprint(len(GetParentList(Unit.GetUnit("Volcano"))[0]))
