@@ -4,15 +4,16 @@ You can test locally, but sometimes it can be useful to debug with the console i
 
 For example, here we import our Python libraries and call the site's API directly:
 
-    import os
     import pprint
-    from google.appengine.api import memcache
-    from google.appengine.api import mail
-    from google.appengine.api import urlfetch
-    from google.appengine.ext import db
-    #pprint.pprint(os.environ.copy())
-    from headers import *
     from api import *
-    from parsers import *
+
     pprint.pprint( "Found %s types." % len( getAllTypes() ) )
 
+    logging.info("Logging ID of this type to commandline console: %s" % tArticle.id)
+
+    p_subtypes = getImmediateSubtypes(tArticle)
+    for t in ["Article", "CreativeWork", "Product", "MedicalEntity"]: 
+        someType = Unit.GetUnit(t)
+        msg =  ( "Direct subtypes of %s: %s" % ( someType.id, ', '.join([str(x.id) for x in p_subtypes]) ) )
+        logging.debug(msg) # see this on commandline if server launched with: dev_appserver.py --log_level debug .
+        pprint.pprint(msg)
