@@ -17,11 +17,8 @@ You can test locally, but sometimes it can be useful to debug with the console i
 
 Another example, finding paths from subtypes to supertypes:
 
-    tRestaurant = Unit.GetUnit("Restaurant")
-    tThing = Unit.GetUnit("Thing")
-    for path in GetParentList(tRestaurant, tThing ):
-        msg = ', '.join([str(x.id) for x in path ])
-        pprint.pprint(msg)
+    for path in GetParentList( Unit.GetUnit("Restaurant") ):
+        pprint.pprint( ', '.join([str(x.id) for x in path ]))
 
 Or 
 
