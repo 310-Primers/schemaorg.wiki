@@ -12,5 +12,5 @@ You can test locally, but sometimes it can be useful to debug with the console i
         p_subtypes = getImmediateSubtypes(someType)
         msg =  ( "Direct subtypes of %s: %s" % ( someType.id, 
                                                  ', '.join([str(x.id) for x in p_subtypes]) ) )
-        logging.debug(msg) # on cmdline if server launched with: dev_appserver.py --log_level debug .
+        logging.debug(msg) # on cmdline if run as: dev_appserver.py --log_level debug .
         pprint.pprint(msg)
