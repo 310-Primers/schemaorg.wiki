@@ -2,8 +2,8 @@ The site is implemented using Google AppEngine - see appengine.google.com for de
 
 You can test locally, but sometimes it can be useful to debug with the console in the admin server. By default this is at [ http://localhost:8000/console]( http://localhost:8000/console)
 
-import pprint
-from api import *
+    import pprint
+    from api import *
 
     pprint.pprint( "Found %s types." % len( getAllTypes() ) )
 
