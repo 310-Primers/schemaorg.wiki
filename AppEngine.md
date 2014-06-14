@@ -28,3 +28,16 @@ Or
     pprint.pprint(len(GetParentList(Unit.GetUnit("Volcano"))[0]))
 
     >>>> 4
+
+
+    fields = GetSources( Unit.GetUnit("domainIncludes"), Unit.GetUnit("LocalBusiness") )
+    for f in fields:
+        pprint.pprint(f.id)
+
+    >>>> 'openingHours'
+    >>>> 'currenciesAccepted'
+    >>>> 'priceRange'
+    >>>> 'branchOf'
+    >>>> 'paymentAccepted'
+
+For the rest of the Python API, see api.py and accompanying tests/
