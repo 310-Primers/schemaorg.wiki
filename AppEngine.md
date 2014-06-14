@@ -14,3 +14,11 @@ You can test locally, but sometimes it can be useful to debug with the console i
                                                  ', '.join([str(x.id) for x in p_subtypes]) ) )
         logging.debug(msg) # on cmdline if run as: dev_appserver.py --log_level debug .
         pprint.pprint(msg)
+
+Another example, finding paths from subtypes to supertypes:
+
+    tRestaurant = Unit.GetUnit("Restaurant")
+    tThing = Unit.GetUnit("Thing")
+    for path in GetParentList(tRestaurant, tThing ):
+        msg = ', '.join([str(x.id) for x in path ])
+        pprint.pprint(msg)
