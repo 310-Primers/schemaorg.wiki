@@ -1,6 +1,6 @@
 The site is implemented using Google AppEngine - see appengine.google.com for details.
 
-You can test locally, but sometimes it can be useful to debug with the console in the admin server. By default this is at `http://localhost:8000/console`
+You can test locally, but sometimes it can be useful to debug with the console in the admin server. By default this is at [ http://localhost:8000/console]( http://localhost:8000/console)
 
 For example, here we import our Python libraries and call the site's API directly:
 
