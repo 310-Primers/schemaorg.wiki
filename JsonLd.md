@@ -2,9 +2,7 @@ Notes on the use of JSON-LD with schema.org
 
 # JSON-LD context file
 
-As of 2014-06-16, schema.org provides a basic "context file" for use by JSON-LD processors.
-
-The most important thing this file does is classify schema.org properties as ID-valued vs literal-valued.
+As of 2014-06-16, schema.org provides a basic "context file" for use by JSON-LD processors. The most important thing this file does is classify schema.org properties as ID-valued vs literal-valued. It is served by content negotiation from schema.org homepage URL, but also available at [/docs/jsonldcontext.json.txt](http://schema.org/docs/jsonldcontext.json.txt) for debugging.
 
 ## Q/A
 
