@@ -6,11 +6,10 @@ As of 2014-06-16, schema.org provides a basic "context file" for use by JSON-LD 
 
 ## Q/A
 
-* How do I over-ride the classification of a property?
-** e.g. if 'publisher' was not marked as taking IDs, you could use:
-*** "publisher": { "@id": "http://example.com" }
-** e.g. if 'publisher' was marked as taking ID, how to override and give it a literal?
-*** "property": { "@value": "Just a string" }
+How do I over-ride the classification of a property?
+e.g. if 'publisher' was not marked as taking IDs, you could use: "publisher": { "@id": "http://example.com" }
+
+e.g. if 'publisher' was marked as taking ID, how to override and give it a literal? Use: "property": { "@value": "Just a string" }
 
 ## Improvements
 
