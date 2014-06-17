@@ -16,4 +16,4 @@ e.g. if 'publisher' was marked as taking ID, how to override and give it a liter
 This initial release is fairly basic. Suggestions here:
 
 * only mark as taking ID if a property has rangeIncludes of URL
-* add more schema hierarchy and data into the file, e.g. see this D3 [demo](http://danbri.org/2013/SchemaD3/examples/4063550/hack3c.html) which uses a [format](view-source:http://danbri.org/2013/SchemaD3/examples/4063550/hackathon-schema2.js) that is simultaneously a JSON-LD context file, D3-understandable JSON, and a minimal RDF schema.
+* add more schema hierarchy and data into the file, e.g. see this D3 [demo](http://danbri.org/2013/SchemaD3/examples/4063550/hack3c.html) which uses a [format](http://danbri.org/2013/SchemaD3/examples/4063550/hackathon-schema2.js) that is simultaneously a JSON-LD context file, D3-understandable JSON, and a minimal RDF schema.
