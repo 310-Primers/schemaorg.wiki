@@ -1,0 +1,1 @@
+*information which will eventually go as another element on http://schema.org/docs/documents.html*
