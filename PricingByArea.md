@@ -48,19 +48,19 @@ Two options were suggested:
 A)
 
 ````HTML
-<div class="pricingReg" itemprop="offers" 
-  itemscope="" itemtype="http://schema.org/Offer">
-  <link itemprop="availability" href="http://schema.org/InStock">
-  <div itemprop="priceSpecification" 
-    itemscope=""  itemtype="http://schema.org/PriceSpecification" >$1.79 /&nbsp;sq. ft.
-    <meta itemprop="priceCurrency" content="USD" />$<span itemprop="price">53.70</span> / case
-    <div itemprop="eligibleQuantity" itemscope itemtype="http://schema.org/QuantitativeValue">
-      &nbsp;(covers&nbsp;<span itemprop="value">30.0</span>&nbsp;sq. ft.
+<div class="pricingReg" itemprop="offers" itemscope="" itemtype="http://schema.org/Offer">
+  <link itemprop="availability" href="http://schema.org/InStock"/>
+  <div itemprop="priceSpecification" itemscope="" itemtype="http://schema.org/PriceSpecification">$1.79 / sq. ft.
+    <meta itemprop="priceCurrency" content="USD"/>$<span itemprop="price">53.70</span> / case
+    <div itemprop="eligibleQuantity" itemscope="" itemtype="http://schema.org/QuantitativeValue">
+      (covers <span itemprop="value">30.0</span> sq. ft.
       <meta itemprop="unitCode" content="FTK"/>)
-      <div itemprop="valueReference" itemscope itemtype="http://schema.org/PriceSpecification">
-      <meta itemprop="price" content="1.79" /><meta itemprop="priceCurrency" content="USD" />
-      <div itemprop="eligibleQuantity" itemscope itemtype="http://schema.org/QuantitativeValue">
-        <meta itemprop="value" content="1" /><meta itemprop="unitCode" content="FTK"/>)
+      <div itemprop="valueReference" itemscope="" itemtype="http://schema.org/PriceSpecification">
+        <meta itemprop="price" content="1.79"/>
+        <meta itemprop="priceCurrency" content="USD"/>
+        <div itemprop="eligibleQuantity" itemscope="" itemtype="http://schema.org/QuantitativeValue">
+          <meta itemprop="value" content="1"/><meta itemprop="unitCode" content="FTK"/>)
+        </div>
       </div>
     </div>
   </div>
