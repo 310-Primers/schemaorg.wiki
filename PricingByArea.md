@@ -88,6 +88,6 @@ B)
 
 Technical details, debates etc.
 
-* C62, "one; piece; unit", [UN/CEFACT code](https://web.archive.org/web/20091222064759/http://www.unece.org/cefact/recommendations/rec20/rec20_rev4E_2006.pdf).
+* C62, "one; piece; unit", [UN/CEFACT code](https://web.archive.org/web/20100122101718/http://www.unece.org/cefact/recommendations/rec20en.htm).
 * https://groups.google.com/forum/#!topic/publishing-statistical-data/gMojBEtvHqQ
 * http://wiki.goodrelations-vocabulary.org/Documentation/UN/CEFACT_Common_Codes
