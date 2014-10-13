@@ -1,19 +1,14 @@
+##Schema.org Best Practice Notes
 
-==Schema.org Best Practice Notes==
- 
 Q: How best to express price per unit of surface?
  
 For example http://www.homedepot.com/p/TrafficMASTER-Ceramica-12-in-x-24-in-Roman-Travertine-Beige-Resilient-Vinyl-Tile-Flooring-30-sq-ft-case-42837/202932034
 
-Scenario: 
-
 In this example, USD  1.79 is the price per square foot, and you can only buy packs for 30 square feet, priced USD53.70 per pack.
-
-... how to markup the price per square foot?
 
 == Answer drafting ==
 
-Notes-in-progress.
+**Notes-in-progress.**
 
 See also http://wiki.goodrelations-vocabulary.org/Cookbook/Pricing
 
