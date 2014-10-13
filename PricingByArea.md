@@ -37,7 +37,7 @@ This is (probably) best handled by the pattern from #1 with the quantity that is
 Note that even if the price was give per 2 sqm, it could still be that the exact quantity is billed, so at a 
 price of 1 USD per 2 sqm, 15 sqm would cost 7,5 USD. With a billing increment of 2 sqm, it would cost the same as 16 sqm.
 
-== Discussion ==
+##Discussion
 
 Two options were suggested:
 
