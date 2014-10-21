@@ -20,15 +20,11 @@ See also http://wiki.goodrelations-vocabulary.org/Cookbook/Pricing
 There are basically the following ways of modeling prices per amount of something:
 
 1. You [Offer](http://schema.org/Offer) a certain amount (e.g. 100 square metres of tiles) and attach a price specification, which either has no unit of measurement or C62 indicating a single 'piece'.
-
 Then the price applies to the quantity mentioned in the offer. This requires that you use a 
 [TypeAndQuantityNode](http://schema.org/TypeAndQuantityNode) attached to the Offer.
-
 2. As before, but with the [unitCode](https://schema.org/unitCode) for the [UnitPriceSpecification](https://schema.org/UnitPriceSpecification) set to the UNCEFACT code for 
 squared metres ('MTK') or squared feet ('FTK').
-
 This would mean that you offer 100 sqm of tiles, and the price is per sqm.
-
 3. A bit more difficult is the case when price is given in multiples or fractions of 
 a UNCEFACT unit, e.g. 1 EUR per 0.5 liter, or 5 USD per 2 sqm.
 
