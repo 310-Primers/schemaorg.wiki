@@ -1,5 +1,7 @@
 ##Schema.org Best Practice Notes
 
+Attempting to document Area and other measures.
+
 Q: How best to express price per unit of surface?
  
 For example http://www.homedepot.com/p/TrafficMASTER-Ceramica-12-in-x-24-in-Roman-Travertine-Beige-Resilient-Vinyl-Tile-Flooring-30-sq-ft-case-42837/202932034
