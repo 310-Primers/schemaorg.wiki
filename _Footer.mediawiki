@@ -1,1 +1,22 @@
 =Issue 254 - accessibility of places=
+
+These pages are for tracking [https://github.com/schemaorg/schemaorg/issues/254 #254]
+
+There are various references we should look at:
+
+==Review-based vocabularies==
+AbleRoad ([http://ableroad.com/detail.php?index=1&newID=reds-kitchen-tavern-peabody&s=reds-kitchen-tavern&s1=peabody%20ma&cat=1&hide=0 example AbleRoad listing]) has 4 categories:
+# visual disability
+# hearing disability
+# mobility disability
+# cognitive disability
+For each of these cases they have 12 properties, which can be ranked 1-5 by reviewer.
+
+AxsMap ([http://www.axsmap.com/venue/ChIJa-2hCM00K4gRMlSgKZjTTgA/?back=%3Fwhat%3DEverything%26where%3Dtoronto%26filter%3Dtrue%26entry%3D3 axsmap example]) has a series of ratings for aspects like "access to toilets", "number of steps", etc. Their vocabulary isn't clear, being presumably only available to members of the site.
+
+Planat.com ([http://www.planat.com/venue/19674 planat example]) uses a review score of 1-5 for each of *visually impaired access
+*wheelchair access
+*hearing impaired access
+
+==Other resources==
+Karen Mardahl has a guide to [https://github.com/kmdk/ally-conf-guide/blob/master/Producing%20a%20Conference%20Accessibility%20Guide.doc producing a conference accessibility guide] which notes a number of useful pieces of information.
