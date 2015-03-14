@@ -1,0 +1,34 @@
+=Relevant information=
+This is really a laundry list of things that someone might look for about a place. The idea is to gather it up, and start to get some system to it, at the same time integrating with things that are already in schema instead of inventing accessibility-specific variants of general-purpose types or properties.
+
+
+;Is the main entrance wide enough to be usable with a wheelchair?
+;Is there an alternative entrance that is wide enough to be usable with a wheelchair?
+:wheelChairEntry (proposed) covers both of these by enumerating possiblities: "main", "separate", "none"
+;What is the location of the doorbell/buzzer at the main entrance?
+;Are corridors (including corners) wide enough to be navigated with a wheelchair?
+;Can electric/power sockets be reached from a sitting position?
+;Where are the electric/power sockets?
+;Can light switches be reached from a sitting position?
+;Can wash basins, kitchen facilities etc. be used from a sitting position?
+;Can lift/elevator buttons be reached from a sitting position?
+;Does the lift/elevator announce each floor with speech?
+;Does the lift/elevator have braille labels for buttons?
+;Does the lift/elevator have tactile buttons?
+;Does the lift/elevator have high-visibility buttons?
+;Is there adequate space for wheelchairs in meeting spaces, auditoriums, dining rooms etc.?
+;Is the reception desk/registration point wheelchair friendly?
+;Is the bar wheelchair friendly?
+;Is there table service?
+;Is the environment free of obstacles at ground-level?
+;Is the environment free of obstacles at head-height?
+;Is there a place where guide dogs (and other service animals) can be fed/watered/relieved?
+;What is the route from the main entrance to the place where guide dogs can be fed/watered/relieved?
+;Are there parking spaces for people with disabilities?
+;How many parking spaces for disabled people are available?
+;How far from the main entrance of the building are the parking spaces for disabled people?
+;Does the emergency system issue both audible and visual signals?
+;Is there a hearing loop/assisted listening system available?
+;Do signs and signage have high visibility?
+;What is the route from the main entrance to X (where X might be the bar, reception, restroom etc.)?
+;Do air-con controls have tactile buttons/speech output?
