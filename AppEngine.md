@@ -41,3 +41,27 @@ Or
     >>>> 'paymentAccepted'
 
 For the rest of the Python API, see api.py and accompanying tests/
+
+
+Here is an example that looks at the outgoing properties attached to each DataType, with particular concern for the different ways of expressing types (these should canonicalize internally to http://schema.org/typeOf btw).
+
+    import pprint
+    from api import *
+
+    for t in ["Text", "Date", "Number", "Boolean", "Time", "DateTime"]: 
+
+        pprint.pprint(t)
+
+        myDT = Unit.GetUnit(t)
+
+        for tt in GetTargets(Unit.GetUnit("rdf:type"), myDT):
+          msg = "Datatype '%s' has rdf:type: '%s' " % ( myDT.id, tt.id )
+          pprint.pprint(msg)
+
+        for tt in GetTargets(Unit.GetUnit("typeOf"), myDT):
+          msg = "Datatype '%s' has typeOf: '%s' " % ( myDT.id, tt.id )
+          pprint.pprint(msg)
+
+        for a in GetArcsOut(myDT):
+          msg = "Datatype '%s' has arc out: '%s' " % (myDT.id, a.id )
+          pprint.pprint(msg)
