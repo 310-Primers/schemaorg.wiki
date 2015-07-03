@@ -44,9 +44,7 @@ Windows X86-64 MSI Installer (2.7.4) [1] (sig)
 Windows X86-64 program database (2.7.4) [1] (sig)
 Windows help file (sig)
 
-You'll likely want to install a pair of installer plus perhaps/optionally 'program database' (whatever that is). If you have 
-a non 2.7.x version of Python installed already, then I guess things are more complex and it might make sense to use a VM or a different
-system user etc to set up an AppEngine-friendly environment.
+You'll likely want to install a pair of installer plus perhaps/optionally 'program database' (whatever that is). If you have a non 2.7.x version of Python installed already, then I guess things are more complex and it might make sense to use a VM or a different system user etc to set up an AppEngine-friendly environment. Windows users - please feel free to improve these docs!
 
 ## Get a copy of schema.org filetree from Github
 
@@ -58,7 +56,7 @@ The usual way to do this is by running "git clone https://github.com/schemaorg/s
 
 ## Using AppEngine
 
-There are basically two ways of using AppEngine: through the GUI, and on the commandline. The commandline tools (at least in OSX, Linux) are installed via a menu option in the GUI. There 
+There are basically two ways of using AppEngine: through the GUI, and on the commandline. The commandline tools (at least in OSX, Linux) are installed via a menu option in the GUI. 
 
 ### Commandline usage
 
