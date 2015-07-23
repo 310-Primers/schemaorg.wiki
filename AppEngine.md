@@ -76,6 +76,8 @@ You can test locally, but sometimes it can be useful to debug with the console i
     import pprint
     from api import *
 
+    read_schemas() # previously automatic
+
     pprint.pprint( "Found %s types." % len( GetAllTypes() ) )
 
     for t in ["Article", "CreativeWork", "Product", "MedicalEntity"]: 
