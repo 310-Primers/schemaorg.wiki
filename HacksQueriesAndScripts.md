@@ -26,6 +26,36 @@ Here is a Python rdflib wrapper to use e.g. as bin/rdfa:
 
 * rdfa ../../schema.rdfa | grep domainIncludes | grep Vehicle | awk '{print $1}' | sed 's#http://schema.org/##' | sed 's/[<>]//g'
 
+### properties with 'date' in their name
+
+    rdfa schema.rdfa | grep -i date | grep Property | awk '{print $1}'
+        <http://schema.org/productionDate>
+        <http://schema.org/scheduledPaymentDate>
+        <http://schema.org/orderDate>
+        <http://schema.org/liveBlogUpdate>
+        <http://schema.org/candidate>
+        <http://schema.org/dateModified>
+        <http://schema.org/datePublished>
+        <http://schema.org/releaseDate>
+        <http://schema.org/candidate>
+        <http://schema.org/endDate>
+        <http://schema.org/dateline>
+        <http://schema.org/startDate>
+        <http://schema.org/dissolutionDate>
+        <http://schema.org/uploadDate>
+        <http://schema.org/vehicleModelDate>
+        <http://schema.org/deathDate>
+        <http://schema.org/foundingDate>
+        <http://schema.org/dateCreated>
+        <http://schema.org/purchaseDate>
+        <http://schema.org/dateIssued>
+        <http://schema.org/birthDate>
+        <http://schema.org/previousStartDate>
+        <http://schema.org/guidelineDate>
+        <http://schema.org/dateVehicleFirstRegistered>
+        <http://schema.org/datePosted>
+
+
 ## SPARQL
 
 Sometimes a real query language is useful.
