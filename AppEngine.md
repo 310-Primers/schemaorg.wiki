@@ -13,6 +13,17 @@ available. Make sure to choose the *Python* version.
 
 AppEngine is documented at https://cloud.google.com/appengine/docs but here are a few points that may help.
 
+### Docker
+
+If you have [Docker](https://www.docker.com/), you can get started in no time using the [mgood/appengine-python](https://hub.docker.com/r/mgood/appengine-python/) image.
+
+For example, this one-liner would start the Web server on port 8080:
+
+```bash
+docker run --rm -it --name appengine --expose 8080 -p 8080:8080 -v `pwd`:/workspace mgood/appengine-python dev_appserver.py --host=0.0.0.0 /workspace
+```
+
+Note: if you're on OSX, you can find the IP of the machine with `docker-machine ip default` (assuming that `default` is the name of the virtual machine).
 
 ### Installation
 
