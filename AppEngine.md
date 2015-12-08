@@ -20,7 +20,7 @@ If you have [Docker](https://www.docker.com/), you can get started in no time us
 For example, this one-liner would start the Web server on port 8080:
 
 ```bash
-docker run --rm -it --name appengine --expose 8080 -p 8080:8080 -v `pwd`:/workspace mgood/appengine-python dev_appserver.py --host=0.0.0.0 /workspace
+docker run --rm -it --name appengine --expose 8080 -p 8080:8080 -v `pwd`:/workspace mgood/appengine-python dev_appserver.py --use_mtime_file_watcher --host=0.0.0.0 /workspace
 ```
 
 Note: if you're on OSX, you can find the IP of the machine with `docker-machine ip default` (assuming that `default` is the name of the virtual machine).
