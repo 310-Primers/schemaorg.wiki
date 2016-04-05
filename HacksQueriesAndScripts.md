@@ -56,6 +56,11 @@ Here is a Python rdflib wrapper to use e.g. as bin/rdfa:
         <http://schema.org/datePosted>
 
 
+## Properties with 'is' in their name, shell script
+
+  ./scripts/rdfa2nt  data/schema.rdfa  | grep "Property" | grep '#type' | grep '/is'
+
+
 ## SPARQL
 
 Sometimes a real query language is useful.
