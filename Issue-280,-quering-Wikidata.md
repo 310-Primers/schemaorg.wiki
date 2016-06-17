@@ -10,14 +10,8 @@ Now, to get back the information, we need  ["figure out the SPARQL for query.wik
 
 ## Test results at query.wikidata.org
 
-...
+... plese show your tests here!!
 
   
 
-
-
-
-* 
-
-* 
 
