@@ -9,9 +9,13 @@ The issue 280 started with the title's suggestion, *"Schema.org should have mapp
 Now, to get back the information, we need  ["figure out the SPARQL for query.wikidata.org that would extract these mappings"](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226857863), as @danbri  suggested.
 
 ## Test results at query.wikidata.org
-
-... plese show your tests here!!
-
-  
-
+The "wanted universe" is  provided by  a simple query, and perhaps works fine for a local Wikidata user (at the [query.wikidata.org](https://query.wikidata.org)'s server without *timeout* restrictions), is like
+```sparql
+SELECT * WHERE {
+  ?x ?eqv ?s . 
+  FILTER (?eqv = wdt:P1709 || ?eqv = wdt:P1628 || ?eqv = wdt:P2235) .
+  FILTER (?s = schema:Person)
+}
+```
+Instead `FILTER (?s = schema:Person)`, need a  kind of  prefixed wildcard (imagine `schema:*`)... Using  regex, for example `FILTER( REGEX(STR(?s), "schema.org") )`, it  produces an  error,  *"Query deadline is expired"*, even when using `LIMIT 1`  clause.
 
