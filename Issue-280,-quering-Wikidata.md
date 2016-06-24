@@ -1,8 +1,10 @@
 The issue 280 started with the title's suggestion, *"Schema.org should have mappings to Wikidata terms where possible"*, but the simplest and collaborative way is to feed Wikidata: these are [the basic @thadguidry  rules](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226664317) to accomplish the task at Wikidata editions,
 
-* Schema.org *Types* mapped using [*Equivalent Class* (P1709)](https://www.wikidata.org/wiki/Property:P1709);
-* Schema.org *Properties* mapped using [*Equivalent Property* (P1628)](https://www.wikidata.org/wiki/Property:P1628);
-* When there's no equivalent but there is a superproperty available, then it will be mapped using [External Superproperty (P2235)](https://www.wikidata.org/wiki/Property:P2235).
+* Schema.org *types* mapped using [(external) *Equivalent Class* (P1709)](https://www.wikidata.org/wiki/Property:P1709);
+* Schema.org *properties* mapped using [(external) *Equivalent Property* (P1628)](https://www.wikidata.org/wiki/Property:P1628).
+* When there's no equivalent but there is a sub/super available, then it (Schema.org *properties* or *types*) will be mapped using:
+  * [(external) *Super-property* (P2235)](https://www.wikidata.org/wiki/Property:P2235);
+  * [(external) *Sub-property* (P2236)](https://www.wikidata.org/wiki/Property:P2236).
 
 -----
 
@@ -21,31 +23,38 @@ SELECT * WHERE {
 ```
 Instead `FILTER (?s = schema:Person)`, need a  kind of  prefixed wildcard (imagine `schema:*`)... Using  regex, for example `FILTER( REGEX(STR(?s), "schema.org") )`, it  produces an  error,  *"Query deadline is expired"*, even when using `LIMIT 1`  clause.
 
-### First working 
-working around... This query works!
-
-```sparql
-SELECT * WHERE {
-{?property wdt:P2235 ?extsuper.}
-UNION { ?property wdt:P2236 ?extsub. }
-UNION { ?property wdt:P1628 ?extequiv. }
-UNION { ?property wdt:P1709 ?_equivalent_class. }
-FILTER( REGEX(STR(?extequiv), "schema.org") ||
-  REGEX(STR(?extsub), "schema.org") ||
-  REGEX(STR(?extsuper), "schema.org") ||
-  REGEX(STR(?_equivalent_class), "schema.org")
-)
-}
-```
-### filtering only entities
-
+A workaround is to use "less generic" quering... It works fine!
 ```sparql
 SELECT * WHERE {  
-       {?x wdt:P2235 ?s.}
-       UNION { ?x wdt:P2236 ?s. }
-       UNION { ?x wdt:P1628 ?s. }
-       UNION { ?x wdt:P1709 ?s. }
+       {?p wdt:P2235 ?s.}
+       UNION { ?p wdt:P2236 ?s. }
+       UNION { ?p wdt:P1628 ?s. }
+       UNION { ?p wdt:P1709 ?s. }
        FILTER( REGEX(STR(?s), "schema.org") )
-       . FILTER( REGEX(STR(?x), "Q") )  
+}
+```
+Add  `. FILTER( REGEX(STR(?x), "Q") )` (or `"P"`) to list only Wikidata-entities or only Wikidata-properties. 
+
+### Standard query
+The @thadguidry  solution  to get relationship information (equivclass, equivprop, sub  or super) is the "standard query" for
+export result to other algorithms, databases or spreadsheets.
+
+```sparql
+SELECT ?pLabel ?p ?equivclass ?equivprop ?sub ?super  
+WHERE {
+  { ?p wdt:P2235 ?super. }
+  UNION
+  { ?p wdt:P2236 ?sub. }
+  UNION
+  { ?p wdt:P1628 ?equivprop. }
+  UNION
+  { ?p wdt:P1709 ?equivclass. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+  FILTER(
+    (REGEX(STR(?equivprop), "schema.org")) 
+    || (REGEX(STR(?sub), "schema.org")) 
+    || (REGEX(STR(?super), "schema.org")) 
+    || (REGEX(STR(?equivclass), "schema.org"))
+  )
 }
 ```
