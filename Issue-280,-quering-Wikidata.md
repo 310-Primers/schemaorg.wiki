@@ -10,9 +10,11 @@ The issue 280 started with the title's suggestion, *"Schema.org should have mapp
 
 Now, to get back the information, we need  ["figure out the SPARQL for query.wikidata.org that would extract these mappings"](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226857863), as @danbri  suggested.
 
-## Test results at query.wikidata.org
+## Quering and exporting
 
-### Simplest
+Test results at query.wikidata.org
+
+### Simplest test
 The "wanted universe" is  provided by  a simple query, and perhaps works fine for a local Wikidata user (at the [query.wikidata.org](https://query.wikidata.org)'s server without *timeout* restrictions), is like
 ```sparql
 SELECT * WHERE {
@@ -35,7 +37,7 @@ SELECT * WHERE {
 ```
 Add  `. FILTER( REGEX(STR(?x), "Q") )` (or `"P"`) to list only Wikidata-entities or only Wikidata-properties. 
 
-### Standard query
+### Standard sparql query
 The @thadguidry  solution  to get relationship information (equivclass, equivprop, sub  or super) is the "standard query" for
 export result to other algorithms, databases or spreadsheets.
 
@@ -57,4 +59,40 @@ WHERE {
     || (REGEX(STR(?equivclass), "schema.org"))
   )
 }
+```
+
+### Standard SQL analysis
+
+After download as CSV (eg. file `wd2schema-std-2016-06.csv`), produce a standard SQL table to manipulate data,
+ 
+```sql
+DROP TABLE IF EXISTS wd2schema_std;
+
+CREATE TABLE  IF NOT EXISTS wd2schema_std_temp (
+	pLabel text,
+	p text,
+	equivclass text,
+	equivprop text,
+	sub text,
+	super text
+);
+
+COPY wd2schema_std_temp
+FROM '/home/data/wd2schema-std-2016-06.csv'
+CSV HEADER;
+
+-- adapat to better structure:
+CREATE TABLE wd2schema_std AS 
+  SELECT plabel as wd_label, p As wd_id, CASE 
+	WHEN equivclass IS NOT NULL THEN 'equivclass'
+	WHEN equivprop IS NOT NULL THEN 'equivprop'
+	WHEN sub IS NOT NULL THEN 'sub'
+	WHEN super IS NOT NULL THEN 'super'
+	END as reltype,
+	COALESCE(equivclass,equivprop,sub,super) as sch_label
+  FROM wd2schema_std_temp;
+DROP TABLE wd2schema_std_temp;
+
+-- clean:
+
 ```
