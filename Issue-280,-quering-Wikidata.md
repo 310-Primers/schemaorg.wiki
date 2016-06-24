@@ -61,7 +61,7 @@ WHERE {
 }
 ```
 
-### Standard SQL analysis
+## Standard SQL analysis
 
 After download as CSV (eg. file `wd2schema-std-2016-06.csv`), produce a standard SQL table to manipulate data,
  
@@ -99,7 +99,7 @@ SET wd_id=  regexp_replace(wd_id, '^https?:[a-z/\.]+', ''),
     sch_label = regexp_replace(sch_label, '^https?://[a-z\.]+/', '');
 ```
 
-Summarizing:
+### Summarizations
 ```sql
 SELECT count(*) as n_tot FROM wd2schema_std;
 
