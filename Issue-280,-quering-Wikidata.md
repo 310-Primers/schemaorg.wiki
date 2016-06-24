@@ -89,10 +89,37 @@ CREATE TABLE wd2schema_std AS
 	WHEN sub IS NOT NULL THEN 'sub'
 	WHEN super IS NOT NULL THEN 'super'
 	END as reltype,
-	COALESCE(equivclass,equivprop,sub,super) as sch_label
+	COALESCE(equivclass,equivprop,sub,super) as sch_id
   FROM wd2schema_std_temp;
 DROP TABLE wd2schema_std_temp;
 
 -- clean:
-
+UPDATE wd2schema_std
+SET wd_id=  regexp_replace(wd_id, '^https?:[a-z/\.]+', ''),
+    sch_label = regexp_replace(sch_label, '^https?://[a-z\.]+/', '');
 ```
+
+Summarizing:
+```sql
+SELECT count(*) as n_tot FROM wd2schema_std;
+
+-- summarize reltypes
+SELECT reltype, count(*) as n
+FROM wd2schema_std
+GROUP BY 1 ORDER BY 1;
+-- summarize plabel that repeat
+SELECT wd_label, count(*) as n
+FROM wd2schema_std
+GROUP BY 1 ORDER BY 2 DESC, 1;
+```
+### Results in 2016-06
+* `n_tot` = 156
+* repeated `wd_label`: location (13), image (3), audience (2), author (2), brand (2), ..., Uniform Resource Locator (2). Only 12 (8%).
+*  reltypes:
+
+|  reltype   | n  |
+|------------|----|
+equivclass | 68
+equivprop  | 66
+sub        | 12
+super      | 10
