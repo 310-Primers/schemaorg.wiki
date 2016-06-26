@@ -5,7 +5,7 @@ This wikipage is for *[issue-280](https://github.com/schemaorg/schemaorg/issues/
 The issue 280 started with the title's suggestion, *"Schema.org should have mappings to Wikidata terms where possible"*, but the simplest and collaborative way is to feed Wikidata: these are [the basic @thadguidry  rules](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226664317) to accomplish the task at Wikidata editions,
 
 * Schema.org *types* mapped using [(external) *Equivalent Class* (P1709)](https://www.wikidata.org/wiki/Property:P1709);
-* Schema.org *properties* mapped using [(external) *Equivalent Property* (P1628)](https://www.wikidata.org/wiki/Property:P1628).
+* Schema.org *properties* mapped using [(external) *Equivalent Property* (P1628)](https://www.wikidata.org/wiki/Property:P1628);
 * When there's no equivalent but there is a sub/super available, then it (Schema.org *properties* or *types*) will be mapped using:
   * [(external) *Super-property* (P2235)](https://www.wikidata.org/wiki/Property:P2235);
   * [(external) *Sub-property* (P2236)](https://www.wikidata.org/wiki/Property:P2236).
