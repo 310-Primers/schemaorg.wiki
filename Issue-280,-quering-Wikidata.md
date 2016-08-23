@@ -67,54 +67,73 @@ WHERE {
 
 ## Standard SQL analysis
 
-After download as CSV (eg. file `wd2schema-std-2016-06.csv`), produce a standard SQL table to manipulate data,
+After download as CSV (eg. file `wd2schema-raw-2016-06.csv`), produce a standard SQL table to manipulate data,
  
 ```sql
 DROP TABLE IF EXISTS wd2schema_std;
 
 CREATE TABLE  IF NOT EXISTS wd2schema_std_temp (
-	pLabel text,
-	p text,
-	equivclass text,
-	equivprop text,
-	sub text,
-	super text
+	pLabel text, p text,
+	equivclass text, equivprop text, sub text, super text
 );
 
-COPY wd2schema_std_temp
-FROM '/home/data/wd2schema-std-2016-06.csv'
-CSV HEADER;
+COPY wd2schema_std_temp FROM '/tmp/wd2schema-raw-2016-06.csv' CSV HEADER;
 
 -- adapat to better structure:
 CREATE TABLE wd2schema_std AS 
-  SELECT plabel as wd_label, p As wd_id, CASE 
-	WHEN equivclass IS NOT NULL THEN 'equivclass'
-	WHEN equivprop IS NOT NULL THEN 'equivprop'
-	WHEN sub IS NOT NULL THEN 'sub'
-	WHEN super IS NOT NULL THEN 'super'
-	END as reltype,
-	COALESCE(equivclass,equivprop,sub,super) as sch_id
-  FROM wd2schema_std_temp;
+  SELECT
+    COALESCE(equivclass,equivprop,sub,super) as sch_id,
+    CASE 
+	    WHEN equivclass IS NOT NULL THEN 'equivclass'
+	    WHEN equivprop IS NOT NULL THEN 'equivprop'
+	    WHEN sub IS NOT NULL THEN 'sub'
+	    WHEN super IS NOT NULL THEN 'super'
+    END as reltype,
+    p As wd_id,
+    plabel as wd_label
+  FROM wd2schema_std_temp
+;
+CREATE VIEW vw_wd2schema_std AS
+  SELECT *, reltype='equivprop' as rel_isprop,
+        ascii(substring(sch_id,1,1)::char)>87 as sch_isprop, 
+        substring(wd_id,1,1)='P' wd_isprop 
+  FROM wd2schema_std BY sch_id,reltype
+;
 DROP TABLE wd2schema_std_temp;
 
 -- clean:
-UPDATE wd2schema_std
-SET wd_id=  regexp_replace(wd_id, '^https?:[a-z/\.]+', ''),
-    sch_label = regexp_replace(sch_label, '^https?://[a-z\.]+/', '');
+UPDATE wd2schema_std SET 
+   wd_id  = regexp_replace(wd_id,  '^https?://[a-z\.]+/?', ''),
+   sch_id = regexp_replace(sch_id, '^https?://[a-z\.]+/?', '')
+;
+-- back as new file:
+COPY (SELECT * FROM wd2schema_std ORDER BY sch_id,reltype) 
+TO '/tmp/wd2schema-std-2016-06.csv' WITH CSV HEADER;
 ```
+So, as input we have `wd2schema-raw-2016-06.csv` and as output  `wd2schema-std-2016-06.csv`, and the SQL database with the same data to perform queries. 
 
 ### Summarizations
 ```sql
 SELECT count(*) as n_tot FROM wd2schema_std;
 
 -- summarize reltypes
-SELECT reltype, count(*) as n
+SELECT reltype, count(*) as n  FROM wd2schema_std
+GROUP BY 1 ORDER BY 1;
+
+-- summarize reltypes by class and prop
+SELECT reltype, sch_id count(*) as n  
 FROM wd2schema_std
 GROUP BY 1 ORDER BY 1;
+
 -- summarize plabel that repeat
-SELECT wd_label, count(*) as n
-FROM wd2schema_std
-GROUP BY 1 ORDER BY 2 DESC, 1;
+SELECT wd_label, count(*) as n FROM wd2schema_std
+GROUP BY 1  HAVING count(*)>1
+ORDER BY 2 DESC, 1;
+
+-- summarize schemaOrg name that repeat
+SELECT sch_id, count(*) as n FROM wd2schema_std
+GROUP BY 1  HAVING count(*)>1
+ORDER BY 2 DESC, 1;
 ```
 ### Results in 2016-06
 * `n_tot` = 156
@@ -127,3 +146,17 @@ equivclass | 68
 equivprop  | 66
 sub        | 12
 super      | 10
+
+### Results in 2016-08
+* `n_tot` = 182
+* repeated `wd_label`: location (13), brand (3), image (3), volume (3), author (2), child (2), director (2) ...
+* repeated `wd_id`:  P276 (13), P40 (2), P433 (2), P478 (2), Q1656682 (2), Q42253 (2), Q431289 (2), Q478798 (2). 
+* repeated `sch_id`: deathPlace (3), name (3), actor (2), author (2), birthDate (2), birthPlace (2), brand (2), ... 
+*  reltypes:
+
+|  reltype   | n  |
+|------------|----|
+equivclass | 80
+equivprop  | 78
+sub        | 12
+super      | 12
