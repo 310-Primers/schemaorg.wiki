@@ -120,10 +120,12 @@ SELECT count(*) as n_tot FROM wd2schema_std;
 SELECT reltype, count(*) as n  FROM wd2schema_std
 GROUP BY 1 ORDER BY 1;
 
--- summarize reltypes by class and prop
-SELECT reltype, sch_id count(*) as n  
-FROM wd2schema_std
-GROUP BY 1 ORDER BY 1;
+-- summarize reltypes and pure_prop
+WITH t AS (
+  SELECT *, (rel_isprop AND sch_isprop AND wd_isprop) as pure_prop
+  FROM vw_wd2schema_std
+) SELECT reltype, pure_prop, count(*) as n
+  FROM t GROUP BY 1,2 ORDER BY 1,2;
 
 -- summarize plabel that repeat
 SELECT wd_label, count(*) as n FROM wd2schema_std
@@ -157,6 +159,7 @@ super      | 10
 |  reltype   | n  |
 |------------|----|
 equivclass | 80
-equivprop  | 78
+pure equivprop | 63
+equivprop  | 15
 sub        | 12
 super      | 12
