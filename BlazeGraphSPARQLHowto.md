@@ -2,11 +2,11 @@ This is a quick writeup showing how to load up the schema.org data dumps into Bl
 
 ## Install Blazegraph
 
-You will need Java, and then you'll need to [download](https://wiki.blazegraph.com/wiki/index.php/GettingStarted) and set up BlazeGraph. For me on OSX all I then needed was to download their blazegraph.jar file and run it from the commandline on my chosen port:
+You will need Java, and then you'll need to [download](https://wiki.blazegraph.com/wiki/index.php/GettingStarted) and set up BlazeGraph. For me on OSX all I then needed was to download their blazegraph.jar file and run it from the commandline with a particular chosen (database) port:
 
 java -Djetty.port=7777 -jar blazegraph.jar 
 
-This brings up an empty database server on my local machine, accessible at http://localhost:9999/blazegraph/
+This brings up an empty database server on my local machine (on a different port - see Blazegraph output to be sure which but default seems to be 9999), accessible at http://localhost:9999/blazegraph/
 
 ## Load Schema.org data dumps
 
