@@ -19,4 +19,15 @@ Now we can enter SPARQL queries. Here is a simple query asking for pairs of type
 
 ![Example query](http://i.imgur.com/7yLgR9G.png)
 
-See also http://query.wikidata.org/ for a similar installation for Wikidata's dataset.
+Here is another more sophisticated query:
+
+`select * where { 
+  graph ?g {
+    ?x rdf:type/rdfs:subClassOf? <http://schema.org/Enumeration> .
+  } 
+}`
+
+
+* See also http://query.wikidata.org/ for a similar installation for Wikidata's dataset.
+* Version 3.1 of Schema.org is [available at Dydra](http://dydra.com/danbri/schema-org-3-1-sdo-makemake/) for online query.
+* Schema.org's unit tests are largely expressed in SPARQL; see [tests](https://github.com/schemaorg/schemaorg/blob/master/tests/test_graphs.py) folder for details.
