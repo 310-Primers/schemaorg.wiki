@@ -15,6 +15,8 @@ First we will need to load the latest schema.org data, in nquads format. See htt
 
 Now we can enter SPARQL queries. Here is a simple query asking for pairs of types where one is a subclass of another.
 
-![Example query](http://i.imgur.com/2etzPgm.png)
+`SELECT ?type1 ?type2 ?g where { GRAPH ?g { ?type1 rdfs:subClassOf ?type2 . } }`
+
+![Example query](http://i.imgur.com/7yLgR9G.png)
 
 See also http://query.wikidata.org/ for a similar installation for Wikidata's dataset.
