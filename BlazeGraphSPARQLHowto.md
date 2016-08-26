@@ -1,6 +1,6 @@
 This is a quick writeup showing how to load up the schema.org data dumps into Blazegraph, one of several implementations of the W3C SPARQL query language.
 
-### Install Blazegraph
+## Install Blazegraph
 
 You will need Java, and then you'll need to [download](https://wiki.blazegraph.com/wiki/index.php/GettingStarted) and set up BlazeGraph. For me on OSX all I then needed was to download their blazegraph.jar file and run it from the commandline on my chosen port:
 
@@ -8,10 +8,14 @@ java -Djetty.port=7777 -jar blazegraph.jar
 
 This brings up an empty database server on my local machine, accessible at http://localhost:9999/blazegraph/
 
-First we will need to load the latest schema.org data, in nquads format. See http://schema.org/docs/developers.html for more options. The nquads version is organized into "sub graphs" for each section of the site, and is available from http://schema.org/version/latest/all-layers.nq
+## Load Schema.org data dumps
+
+Next we will need to load the latest schema.org data, in nquads format. See http://schema.org/docs/developers.html for more options. The nquads version is organized into "sub graphs" for each section of the site, and is available from http://schema.org/version/latest/all-layers.nq
 
 
 ![Initial blazegraph data loading screen](http://i.imgur.com/2etzPgm.png)
+
+## Query Schema.org definitions using W3C SPARQL
 
 Now we can enter SPARQL queries. Here is a simple query asking for pairs of types where one is a subclass of another.
 
