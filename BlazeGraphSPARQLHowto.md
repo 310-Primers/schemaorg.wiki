@@ -12,6 +12,12 @@ This brings up an empty database server on my local machine (on a different port
 
 Next we will need to load the latest schema.org data, in nquads format. See http://schema.org/docs/developers.html for more options. The nquads version is organized into "sub graphs" for each section of the site, and is available from http://schema.org/version/latest/all-layers.nq
 
+1. Use the "type" dropdown, select "File path or URL".
+2. Paste  http://schema.org/version/latest/all-layers.nq into the main textarea.
+3. Set format to N-Quads.
+4. Load the data via "Update" button.
+
+If you prefer all schemas mixed together with no graphs, other data dumps can be used.
 
 ![Initial blazegraph data loading screen](http://i.imgur.com/2etzPgm.png)
 
