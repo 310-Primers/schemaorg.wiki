@@ -1,5 +1,3 @@
-# Stepped Release on to Public Sites
-
 To put a new release on to a public site (webschemas.org, schema.org).  We need to load a new labeled version onto the site, exercise the site to get the caching loaded, then divert traffic to that new loaded version.
 
 ## Step 1.  Label version
