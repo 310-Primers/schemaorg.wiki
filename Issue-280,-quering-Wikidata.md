@@ -124,7 +124,7 @@ CREATE VIEW vw_wd2schema_std AS
   SELECT *, reltype='equivprop' as rel_isprop,
         ascii(substring(sch_id,1,1)::char)>87 as sch_isprop, 
         substring(wd_id,1,1)='P' wd_isprop 
-  FROM wd2schema_std BY sch_id,reltype
+  FROM wd2schema_std ORDER BY sch_id,reltype
 ;
 DROP TABLE wd2schema_std_temp;
 
@@ -135,7 +135,7 @@ UPDATE wd2schema_std SET
 ;
 -- back as new file:
 COPY (SELECT * FROM wd2schema_std ORDER BY sch_id,reltype) 
-TO '/tmp/wd2schema-std-2016-06.csv' WITH CSV HEADER;
+TO '/tmp/wd2schema-std-2017-05.csv' WITH CSV HEADER;
 ```
 So, as input we have `wd2schema-raw-2016-06.csv` and as output  `wd2schema-std-2016-06.csv`, and the SQL database with the same data to perform queries. 
 
@@ -154,20 +154,43 @@ WITH t AS (
 ) SELECT reltype, pure_prop, count(*) as n
   FROM t GROUP BY 1,2 ORDER BY 1,2;
 
+-- summarize schemaOrg name that repeat
+SELECT sch_id, count(*) as n FROM wd2schema_std
+GROUP BY 1  HAVING count(*)>1
+ORDER BY 2 DESC, 1;
+
 -- summarize plabel that repeat
 SELECT wd_label, count(*) as n FROM wd2schema_std
 GROUP BY 1  HAVING count(*)>1
 ORDER BY 2 DESC, 1;
 
--- summarize schemaOrg name that repeat
-SELECT sch_id, count(*) as n FROM wd2schema_std
+-- summarize wd_id that repeat
+SELECT wd_id, count(*) as n FROM wd2schema_std
 GROUP BY 1  HAVING count(*)>1
 ORDER BY 2 DESC, 1;
+
 ```
+
 ### Results in 2017-05
+
 - `n_tot` = 508  &nbsp; (without "exact" reduces to 444)
 
-...
+- repeated `wd_label`: service (19), seat (5),  composer (3), duration (3), ..., answer (2), audience (2), ...
+
+- repeated `sch_id`: (empty 64), AdministrativeArea (2), audience (2), award (2), BankOrCreditUnion (2), BarOrPub (2), brand (2)... 25 cases.
+
+- repeated `wd_id`:  Q7406919 (19), Q2731419 (5), P710 (3), Q42253 (3), P580 (2), P580 (2), P86 (2), Q1004 (2), Q13442814 (2)... 23 cases.
+
+
+-  reltypes:
+
+| reltype | n |
+| --- | --- |
+| equivclass | 332 |
+| equivprop  |  84 |
+| exact      |  64 |
+| sub        |  22 |
+| super      |   6 |
 
 ### Results in 2016-10
 - `n_tot` = 435
