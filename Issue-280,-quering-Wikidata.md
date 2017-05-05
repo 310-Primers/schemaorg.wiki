@@ -4,6 +4,7 @@ This wikipage is for *[issue-280](https://github.com/schemaorg/schemaorg/issues/
 
 The issue 280 started with the title's suggestion, *"Schema.org should have mappings to Wikidata terms where possible"*, but the simplest and collaborative way is to feed Wikidata: these are [the basic @thadguidry  rules](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226664317) to accomplish the task at Wikidata editions,
 
+* Schema.org *types* mapped using [*exact match* (P2888)]
 * Schema.org *types* mapped using [(external) *Equivalent Class* (P1709)](https://www.wikidata.org/wiki/Property:P1709);
 * Schema.org *properties* mapped using [(external) *Equivalent Property* (P1628)](https://www.wikidata.org/wiki/Property:P1628);
 * When there's no equivalent but there is a sub/super available, then it (Schema.org *properties* or *types*) will be mapped using:
@@ -23,7 +24,7 @@ The "wanted universe" is  provided by  a simple query, and perhaps works fine fo
 ```sparql
 SELECT * WHERE {
   ?x ?eqv ?s . 
-  FILTER (?eqv = wdt:P1709 || ?eqv = wdt:P1628 || ?eqv = wdt:P2235) .
+  FILTER (?eqv = wdt:P1709 || ?eqv = wdt:P1628 || ?eqv = wdt:P2235 || ?eqv = wdt:P2888) .
   FILTER (?s = schema:Person)
 }
 ```
@@ -36,6 +37,7 @@ SELECT * WHERE {
        UNION { ?p wdt:P2236 ?s. }
        UNION { ?p wdt:P1628 ?s. }
        UNION { ?p wdt:P1709 ?s. }
+       UNION { ?p wdt:P2888 ?s. }
        FILTER( REGEX(STR(?s), "schema.org") )
 }
 ```
@@ -46,7 +48,7 @@ The @thadguidry  solution  to get relationship information (equivclass, equivpro
 export result to other algorithms, databases or spreadsheets.
 
 ```sparql
-SELECT ?pLabel ?p ?equivclass ?equivprop ?sub ?super  
+SELECT ?pLabel ?p ?equivclass ?equivprop ?sub ?super ?exact  
 WHERE {
   { ?p wdt:P2235 ?super. }
   UNION
@@ -55,12 +57,15 @@ WHERE {
   { ?p wdt:P1628 ?equivprop. }
   UNION
   { ?p wdt:P1709 ?equivclass. }
+  UNION
+  { ?p wdt:P2888 ?exact. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
   FILTER(
     (REGEX(STR(?equivprop), "schema.org")) 
     || (REGEX(STR(?sub), "schema.org")) 
     || (REGEX(STR(?super), "schema.org")) 
     || (REGEX(STR(?equivclass), "schema.org"))
+    || (REGEX(STR(?exact), "schema.org"))
   )
 }
 ```
@@ -74,7 +79,7 @@ DROP TABLE IF EXISTS wd2schema_std;
 
 CREATE TABLE  IF NOT EXISTS wd2schema_std_temp (
 	pLabel text, p text,
-	equivclass text, equivprop text, sub text, super text
+	equivclass text, equivprop text, sub text, super text, exact text
 );
 
 COPY wd2schema_std_temp FROM '/tmp/wd2schema-raw-2016-06.csv' CSV HEADER;
@@ -88,6 +93,7 @@ CREATE TABLE wd2schema_std AS
 	    WHEN equivprop IS NOT NULL THEN 'equivprop'
 	    WHEN sub IS NOT NULL THEN 'sub'
 	    WHEN super IS NOT NULL THEN 'super'
+	    WHEN exact IS NOT NULL THEN 'exact'
     END as reltype,
     p As wd_id,
     plabel as wd_label
