@@ -1,6 +1,24 @@
 This wikipage is for *[issue-280](https://github.com/schemaorg/schemaorg/issues/280)'s working group* subsidy and reference.  See  also [Wikidata's Guidelines for external relationships](https://www.wikidata.org/wiki/Help:Statements/Guidelines_for_external_relationships#schema_case).
 
+* [Introduction](#introduction)
+
+* [Quering and exporting](#quering-and-exporting)
+
+  - [Simplest test](#simplest-test)
+
+  - [Standard sparql query](#standard-sparql-query)
+ 
+* [Standard SQL analysis](#standard-sql-analysis)
+
+  - [Summarizations](#summarizations)
+  - [Results in 2017-05](#results-in-2017-05)
+  - [Results in 2016-10](#results-in-2016-10)
+  - [Results in 2016-08](#results-in-2016-08)
+  - [Results in 2016-06](#results-in-2016-06)
+
 -----
+
+## Introduction
 
 The issue 280 started with the title's suggestion, *"Schema.org should have mappings to Wikidata terms where possible"*, but the simplest and collaborative way is to feed Wikidata: these are [the basic @thadguidry  rules](https://github.com/schemaorg/schemaorg/issues/280#issuecomment-226664317) to accomplish the task at Wikidata editions,
 
@@ -162,18 +180,6 @@ ORDER BY 2 DESC, 1;
 | sub | 22 |
 | super | 4 |
 
-### Results in 2016-06
-* `n_tot` = 156
-* repeated `wd_label`: location (13), image (3), audience (2), author (2), brand (2), ..., Uniform Resource Locator (2). Only 12 (8%).
-*  reltypes:
-
-|  reltype   | n  |
-|------------|----|
-equivclass | 68
-equivprop  | 66
-sub        | 12
-super      | 10
-
 ### Results in 2016-08
 * `n_tot` = 182
 * repeated `wd_label`: location (13), brand (3), image (3), volume (3), author (2), child (2), director (2) ...
@@ -188,3 +194,16 @@ pure equivprop | 63
 equivprop  | 15
 sub        | 12
 super      | 12
+
+### Results in 2016-06
+* `n_tot` = 156
+* repeated `wd_label`: location (13), image (3), audience (2), author (2), brand (2), ..., Uniform Resource Locator (2). Only 12 (8%).
+*  reltypes:
+
+|  reltype   | n  |
+|------------|----|
+equivclass | 68
+equivprop  | 66
+sub        | 12
+super      | 10
+
