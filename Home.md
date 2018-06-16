@@ -18,3 +18,6 @@
 
 ### 2. Running a copy of Schema.org yourself
 * https://github.com/schemaorg/schemaorg/wiki/AppEngine
+
+### 3. Contributing
+* [[Contributing]]
