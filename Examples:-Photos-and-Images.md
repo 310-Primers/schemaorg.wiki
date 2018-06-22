@@ -4,7 +4,7 @@
 I am writing a job board, and trying to use schema.org schemas in my data model. I notice for Place that I have the property "photo", which supersedes "photos" in the schema. How should I handle having multiple photos for a Place? My question is more general than this particular instance - I see a few other situations where a schema specifies a single object as the Expected Type, and I need to use a collection of objects.
 
 ## Answer:
-As long as you're declaring each instance of a schema.org/photo within the scope of a schema.org/Place you're good-to-go.
+As long as you're declaring each instance of a [schema.org/photo](http://schema.org/photo) within the scope of a [schema.org/Place](http://schema.org/Place) you're good-to-go.
 
 In JSON-LD this is readily accomplished by using an array (JSON-LD example 1):
 
@@ -29,7 +29,7 @@ In JSON-LD this is readily accomplished by using an array (JSON-LD example 1):
 </script>
 ```
 
-Here's a simpler example using schema.org/image rather than schema.org/photo, as image can use the expected type schema.org/URL (JSON-LD example 2):
+Here's a simpler example using [schema.org/image](http://schema.org/image) rather than [schema.org/photo](http://schema.org/photo), as image can use the expected type [schema.org/URL](http://schema.org/URL) (JSON-LD example 2):
 
 ```
 <script type="application/ld+json">
