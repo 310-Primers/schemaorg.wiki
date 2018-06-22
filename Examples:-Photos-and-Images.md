@@ -67,7 +67,7 @@ And the equivalent of JSON-LD example 2 in microdata:
 </div>
 ```
 
-If you run the examples through the Google Structured Data Testing Tool you'll see that the output of the first JSON-LD is exactly equivalent of that of the first microdata example, and ditto for the second JSON-LD and microdata examples.
+If you run the examples through the [Google Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool) you'll see that the output of the first JSON-LD is exactly equivalent of that of the first microdata example, and ditto for the second JSON-LD and microdata examples.
 
 > My question is more general than this particular instance - I see a few other situations where a schema specifies a single object as the Expected Type, and I need to use a collection of objects.
 
