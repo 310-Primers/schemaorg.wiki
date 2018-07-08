@@ -26,7 +26,7 @@ The unit is encoded using the property
 
     https://auto.schema.org/unitCode
 
-So you can use various UN/CEFACT Common Code unit codes for a weight.  For our example, we will specify the weight in kilograms using the CEFACT code, although we could have chosen another measure such as pounds (LBR).  Note that the CEFACT is not identical to some common abbreviations.  In CEFACT, kilogram is KGM, not KG (which represents a "keg" in CEFACT). The potential for such confusion is an important reason to use a standard code such as CEFACT. 
+So you can use various UN/CEFACT Common Code unit codes for a weight.  For our example, we will specify the weight in kilograms using the CEFACT code, although we could have chosen another measure such as pounds (LBR).  Note that the CEFACT code will be different from some common abbreviations.  In CEFACT, kilogram is KGM, not KG (which represents a "keg" in CEFACT). The potential for such confusion is an important reason to use a standard code such as CEFACT. 
 
 
 ```
