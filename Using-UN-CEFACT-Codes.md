@@ -141,6 +141,6 @@ In some cases, data publishers will need to specify a unit for which there is no
  </script>   
 ```
 
-If there's any possibilsity the quantity of the value can be interpreted more than one way, it's helpful to indicate units separately from the name and from the value.  This avoids the problem of needint to indicate the units as part of the name (e.g. "Size expressed in X units"), or within the value itself ("6 units").
+If there's any possibility the quantity of the value can be interpreted more than one way, it's helpful to indicate units separately from the name and from the value.  This avoids the problem of needing to indicate the units as part of the name (e.g. "Size expressed in X units"), or within the value itself ("6 units").
 
 
