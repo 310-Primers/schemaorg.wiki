@@ -4,6 +4,7 @@
 ### [FAQ](https://schema.org/docs/faq.html)
 ### [Official Site](http://schema.org)
 ### [Official Documentation](https://schema.org/docs/documents.html)
+### [[Community Documentation]]
 ### [[Community Examples]]
 ### Contact Us and Help:
 * Our Mailing list: public-schemaorg@w3.org
