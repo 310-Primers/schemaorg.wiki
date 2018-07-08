@@ -11,5 +11,5 @@ When creating a new Wiki page for this list, prefix the Title with "Examples:"
 ## Businesses
 1. ...
 ## Community Documentation
-1. [[-Using-UN-CEFACT-Codes]]
+1. [[Examples:-Using-UN-CEFACT-Codes]]
 2. ...
