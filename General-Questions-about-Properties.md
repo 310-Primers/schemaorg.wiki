@@ -21,15 +21,9 @@ There will always be regional variations in how speakers refer tocertain entitie
 
 Sometimes, schema.org uses wording in its definitions that introduces a cultural bias, but keep in mind that we always have to strike a balance between maximum familiarity (referring to categories of existence that the target audience comprehends well) and maximum genenericness. If we call a class "LocationOfSalesOfServiceProvisioning", we make clear that we want not only shops but also bus stops and canoe rental places. If we use "shop" or "store" or "local business", we make it easy for the many local businesses to find the proper type and harder for the edge cases.
 
-The schema.org community welcomes requests submitted in GitHub to improve the definitions of entities and properties so that they are understandable to audiences in different countries.  The original question prompted a action to revise terminology relating to camping, which differs in British and American English.  
+The schema.org community welcomes requests submitted in GitHub to improve the definitions of entities and properties so that they are understandable to audiences in different countries.  The original question prompted an action to revise definitions relating to camping, which differs in British and American English.  
 
 As a general practice, schema.org does not rename properties unless the current naming is found to be causing widespread problems and mis-use.  Becuase current  properties are widely deployed in existing IT systems, it is disruptive to rename these properties, and so this is only done in exceptional circumstances.
 
 
-## It doesn't seem that an entity type or property is available that I need 
 
-First, look over the definitions of entity types and properties. They will often provide examples to indicate their range of uses. The definition is sometimes broader than the name of the property might first imply. 
-
-Also, check that the property you want is not associated with a parent entity type, or another entity type. For example, Cars have many properties.  Many of these properties at the level of Vehicle, since they apply to motorbikes, coaches, and maybe boats and airplanes alike.
-
-If a property for an entity type is missing that you need, you are welcome to propose the new property by raising an issue in GitHub.
