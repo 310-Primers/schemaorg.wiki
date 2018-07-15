@@ -16,11 +16,11 @@ MTEs extend the concept of multiple inheritence by allowing data publishers to s
 
 *Case 1: When there is an overlap in the types of entities involved*
 
-Example: A Book can also be a Product.  Not every Book has an offer associated with them.  But a Book that has an offer would be a Product as well.  When the publisher needs to use properties associated with another schema.org entity type, they can use the MTE.  
+Example: A Book can also be a Product.  Not every Book has an offer associated with it.  But a Book that has an offer would be a Product as well.  When the publisher needs to use properties associated with another schema.org entity type, they can use the MTE.  
 
 *Case 2: When you want to indicate more specialized types*
 
-Example: An Asiatic lion is a Thing, but also an animal.  However, schema.org doesn't have a distinct entity type for animals.  To indicate that an Asiatic lion is a type of animal, it is necessary to use another vocabulary, such as Wikidata.  The online publisher can indicate that the entity is Thing in schema.org  with a property of `"name": "Asiatic lion"`, and also indicate it is an type of animal or a type of lion using Wikidata or some other vocabulary.
+Example: An Asiatic lion is a Thing, but also an animal.  However, schema.org doesn't have a distinct entity type for animals.  To indicate that an Asiatic lion is a type of animal, it is necessary to use another vocabulary, such as Wikidata.  The online publisher can indicate that the entity is Thing in schema.org  with a property of `"name": "Asiatic lion"`, and also indicate it is an type of animal or a [type of lion](https://www.wikidata.org/wiki/Q140) using Wikidata or some other vocabulary.
 
 
 ## How does one specify MTEs?
@@ -37,7 +37,7 @@ In JSON-LD, create an array and list the Types in the array:
 ```
 
 
-For example, to indicate in JSON-LD that a Product is Sushi using Wikidata:
+For example, to indicate in JSON-LD that a Product is sushi using Wikidata:
 
     { 
     "@context":"http://schema.org", 
