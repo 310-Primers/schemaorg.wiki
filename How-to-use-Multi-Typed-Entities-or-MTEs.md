@@ -39,7 +39,7 @@ In JSON-LD, create an array and list the Types in the array:
 
 For example, to indicate in JSON-LD that a Product is Sushi using Wikidata:
 
-```
+```JSON
 { 
 "@context":"http://schema.org", 
 "@type":["Product", "https://www.wikidata.org/wiki/Q192935, "https://www.wikidata.org/wiki/Q46383", "https://www.wikidata.org/wiki/Q44480854"], 
