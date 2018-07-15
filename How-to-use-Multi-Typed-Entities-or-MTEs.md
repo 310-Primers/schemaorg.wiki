@@ -33,6 +33,7 @@ In JSON-LD, create an array and list the Types in the array:
 ```"@context": "http://schema.org/",
 "@type": ["HotelRoom","Product"],```
 
+
 For example, to indicate that a Product is Sushi:
 
 ```
@@ -47,10 +48,12 @@ For example, to indicate that a Product is Sushi:
 ```
 
 In RDFa, include the types in the `typeof` property :
+
 `<div vocab="http://schema.org/" typeof="HotelRoom Product">`
 
 
 In Microdata, the types are indicated with URLs and can be listed within the `itemtype` property:
+
 `<div itemscope itemtype="http://schema.org/HotelRoom http://schema.org/Product">`
 
 Microdata also provides a special property called `additionalType` to specify additional types.  Its use is optional.
