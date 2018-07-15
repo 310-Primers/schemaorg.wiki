@@ -20,7 +20,7 @@ Example: A Book can also be a Product.  Not every Book has an offer associated w
 
 *Case 2: When you want to indicate more specialized types*
 
-Example: An Asiatic lion is a Thing, but also an animal.  However, schema.org doesn't have a distinct entity type for animals.  To indicate that an Asiatic lion is a type of animal, it is necessary to use another vocabulary, such as Wikidata.  The online publisher can indicate that the entity is Thing in schema.org  with a property of `"name": "lion"`, and also indicate it is an type of animal or a type of lion using Wikidata or some other vocabulary.
+Example: An Asiatic lion is a Thing, but also an animal.  However, schema.org doesn't have a distinct entity type for animals.  To indicate that an Asiatic lion is a type of animal, it is necessary to use another vocabulary, such as Wikidata.  The online publisher can indicate that the entity is Thing in schema.org  with a property of `"name": "Asiatic lion"`, and also indicate it is an type of animal or a type of lion using Wikidata or some other vocabulary.
 
 
 ## How does one specify MTEs?
