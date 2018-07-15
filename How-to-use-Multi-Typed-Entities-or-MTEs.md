@@ -1,4 +1,4 @@
-Note: the topic of Multi Type Entities (MTEs) routinely generates questions.  We will continue to add information to this page as questions arise, or developments happen.
+Note: the topic of Multi Typed Entities (MTEs) routinely generates questions.  We will continue to add information to this page as questions arise, or developments happen.
 
 ##  What are MTEs?
 
