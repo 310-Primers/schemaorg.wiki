@@ -30,8 +30,8 @@ In many cases, specifying MTEs is straightforward.  Instead of listing just one 
 How MTEs are specified varies according to the syntax used.
 
 In JSON-LD, create an array and list the Types in the array:
-```"@context": "http://schema.org/",
-"@type": ["HotelRoom","Product"],```
+`"@context": "http://schema.org/",
+"@type": ["HotelRoom","Product"],`
 
 
 For example, to indicate that a Product is Sushi:
