@@ -1,4 +1,4 @@
-## Some of the properties listed don't seem relevant to my location.  What should I do?
+## Some of the properties listed don't seem relevant to my location or part of the world.  What should I do?
 
 
 Just omit the property when you don't have data about it or do not need the information.
