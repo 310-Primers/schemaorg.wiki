@@ -30,11 +30,14 @@ In many cases, specifying MTEs is straightforward.  Instead of listing just one 
 How MTEs are specified varies according to the syntax used.
 
 In JSON-LD, create an array and list the Types in the array:
-`"@context": "http://schema.org/",
-"@type": ["HotelRoom","Product"],`
+
+```
+"@context": "http://schema.org/",
+"@type": ["HotelRoom","Product"],
+```
 
 
-For example, to indicate that a Product is Sushi:
+For example, to indicate in JSON-LD that a Product is Sushi using Wikidata:
 
 ```
 { 
@@ -81,11 +84,11 @@ As a general rule, only use a MTE when you need to describe properties of differ
 
 ## I don't know which entity type is best to use to describe an event, which could be classified more than one way. Should I include all of them?
 
-...
+...(Answer pending)
 
 
-## The (Hotel)[https://schema.org/docs/hotels.html] example uses the Product entity type, not the Offer type.  Why?
+## The [Hotel](https://schema.org/docs/hotels.html) example uses the Product entity type, not the Offer type.  Why?
 
-...
+...(Answer pending)
 
 
