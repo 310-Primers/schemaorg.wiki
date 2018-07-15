@@ -8,7 +8,7 @@ An MTE is used when a single entity is defined by more than one type.  That is, 
 
 The [data model](https://schema.org/docs/datamodel.html) of schema.org supports a multiple inheritance hierarchy where each type may be a sub-class of multiple types.
 
-For example, a LocalBusiness entity type belongs to both the Place and  Organization entity types.  It inherits properties from both.
+For example, the LocalBusiness entity type belongs to both the Place and  Organization entity types.  It inherits properties from both.
 
 MTEs extend the concept of multiple inheritence by allowing data publishers to specify more than one entity type.
 
