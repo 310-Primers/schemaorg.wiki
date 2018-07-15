@@ -14,7 +14,7 @@ MTEs extend the concept of multiple inheritence by allowing data publishers to s
 
 ## When should you use MTEs?
 
-*Case 1: When there is an overlap in the kind of entities involved*
+*Case 1: When there is an overlap in the types of entities involved*
 
 Example: A Book can also be a Product.  Not every Book has an offer associated with them.  But a Book that has an offer would be a Product as well.  When the publisher needs to use properties associated with another schema.org entity type, they can use the MTE.  
 
