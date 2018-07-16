@@ -32,7 +32,7 @@ How MTEs are specified varies according to the syntax used.
 There are 2 forms that an MTE can have, either internal or external.
 
 ### Internal MTE
-An example of an **internal MTE** would be multiple Schema.org Types designated with `@type`
+An example of an **internal MTE** would be using multiple Schema.org Types designated with `@type`
 In JSON-LD, create an array and list the Types in the array:
 
 ```
