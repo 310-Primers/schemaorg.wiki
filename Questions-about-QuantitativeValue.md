@@ -1,6 +1,6 @@
 # Usage of QuantitativeValue 
 ## Open Intervals
-From Martin Hepp on the mailing list:
+From Martin Hepp:
 
 ### 1. For quantitative values, it is straightforward to model [open intervals](https://en.wikipedia.org/wiki/Level_of_measurement#Interval_scale) for any datatype:
 
