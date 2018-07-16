@@ -9,7 +9,7 @@
 ### Contact Us and Help:
 * Our Mailing list: public-schemaorg@w3.org
 * [Stackoverflow](https://stackoverflow.com/questions/tagged/schema.org)
-* Gitter: COMING SOON !
+* Slack channel: COMING SOON !
 
 ## For Developers:
 ### [Download Machine Readable Files & Linked Data](https://schema.org/docs/developers.html)
