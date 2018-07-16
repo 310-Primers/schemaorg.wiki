@@ -84,7 +84,9 @@ As a general rule, only use an MTE when you need to describe properties of diffe
 
 ## I don't know which entity type is best to use to describe an event, which could be classified more than one way. Should I include all of them?
 
-You can, but just be careful where/when you need to use the MTE pattern.  For instance, instead of saying an Event is also a type of Opera, you might not want to say the Event itself is an opera, but instead that an Opera is being shown at the Event gathering itself.  Its fine to do either usually, but think about the data you have or what you want to say or present to data consumers does need some thought.  You can always ask others what they think on our Schema.org mailing list!
+Incorrectly adding extra Types that are not applicable to the data will cause consumers to typically consider your data as providing lower quality.  "not a good thing".  So its better to avoid spamming MTE's since it hurts everyone rather than helping.  For example, avoid adding a Festival Type to an Event Type when you are not sure it was a Festival or not, but sure that it was an Event.  Ask on our mailing list when you have questions like this.
+
+Be careful where/when you need to use the MTE pattern.  For instance, instead of saying an Event is also a type of Opera, you might not want to say the Event itself is an opera, but instead that an Opera is being shown at the Event gathering itself.  Its fine to do either usually, but think about the data you have or what you want to say or present to data consumers does need some thought.  You can always ask others what they think on our Schema.org mailing list!
 
 An alternative way to handle classifying is actually through more use of Properties, rather than classifying with more Types, for instance, saying the performance at an Event is a type of genre by using the Property [workPerformed](http://schema.org/workPerformed) , rather than multi-typing the Event with "MusicEvent" or "http://vocab.getty.edu/aat/300054147", you can just say the performance is an Opera genre, like so:
 
