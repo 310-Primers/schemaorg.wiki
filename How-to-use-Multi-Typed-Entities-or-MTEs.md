@@ -44,14 +44,16 @@ An example of an **external MTE** would be using the property [additionalType](h
 
 For example, to indicate in JSON-LD that a Product is also sushi using Wikidata with 3 additional types:
 ```json
-    { 
+{ 
     "@context":"http://schema.org",
     "@type":"Product",
+    "name":"Sushi",
     "additionalType":["https://www.wikidata.org/wiki/Q192935","https://www.wikidata.org/wiki/Q46383","https://www.wikidata.org/wiki/Q44480854"],
     "url":"https://www.pfchangs.com/menu/main/sushi",
     "brand":{
       "@id":"https://www.pfchangs.com",
-      "@type":"Organization"
+      "@type":"Organization",
+      "name":"P.F. Chang's"
       }
     }
 ```
