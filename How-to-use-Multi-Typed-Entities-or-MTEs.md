@@ -29,23 +29,28 @@ In many cases, specifying MTEs is straightforward.  Instead of listing just one 
 
 How MTEs are specified varies according to the syntax used.
 
+There are 2 forms that an MTE can have, either internal or external.
+
+### Internal MTE
+An example of an **internal MTE** would be multiple Schema.org Types designated with `@type`
 In JSON-LD, create an array and list the Types in the array:
 
 ```
 "@context": "http://schema.org/",
 "@type": ["HotelRoom","Product"]
 ```
+### External MTE
+An example of an **external MTE** would be using the property [additionalType](http://schema.org/additionalType).
 
-
-For example, to indicate in JSON-LD that a Product is sushi using Wikidata:
+For example, to indicate in JSON-LD that a Product is also sushi using Wikidata with 3 additional types:
 ```json
     { 
-    "@context":"http://schema.org", 
-    "@type":["Product", "https://www.wikidata.org/wiki/Q192935", "https://www.wikidata.org/wiki/Q46383", 
-    "https://www.wikidata.org/wiki/Q44480854"], 
-    "url":"https://www.pfchangs.com/menu/main/sushi", 
-    "brand":{ 
-      "@id":"https://www.pfchangs.com", 
+    "@context":"http://schema.org",
+    "@type":"Product",
+    "additionalType":["https://www.wikidata.org/wiki/Q192935","https://www.wikidata.org/wiki/Q46383","https://www.wikidata.org/wiki/Q44480854"],
+    "url":"https://www.pfchangs.com/menu/main/sushi",
+    "brand":{
+      "@id":"https://www.pfchangs.com",
       "@type":"Organization"
       }
     }
