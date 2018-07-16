@@ -2,7 +2,7 @@ Note: the topic of Multi Typed Entities (MTEs) routinely generates questions.  W
 
 ##  What are MTEs?
 
-An MTE or Multi-Typed Entity is used when a single entity is defined by more than one type.  That is, the data publisher can indicate two or more entity types to describe the entity.  Some quick examples would be classifying a Cat as a type of Pet and a Mammal, or a ComedyEvent that is broadcast and so is also a BroadcastEvent.
+An MTE or Multi-Typed Entity is used when a single entity is defined by more than one type.  That is, the data publisher can indicate two or more entity types to describe the entity.  A simple non-working example would be classifying a Cat as a type of Pet and a Mammal.  A working example would be a ComedyEvent that is broadcast and so is also a BroadcastEvent.
 
 ## How do MTEs differ from multiple inheritance?
 
