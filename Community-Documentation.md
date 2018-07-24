@@ -4,4 +4,4 @@
 3. [[Questions about Terminology]] - Why did Schema.org choose a name for a property that way ?
 4. [[Using UN CEFACT Codes]]
 5. [[Questions about QuantitativeValue]]
-6. [[Questions regarding JSON-LD]]
+6. [[JSON-LD Questions]]
