@@ -1,4 +1,4 @@
-Some resources posted elsewhere relating to the schema.org vocabulary. Pages that go into more depth about how to use the schema.org vocabulary (does not include pages about applications or tools relating to schema.org, such as search engines or plug-ins.  Please refer to other resources.)
+Some resources posted elsewhere relating to the schema.org vocabulary. These pages that go into more depth about how to use the schema.org vocabulary (Note: linked resource do not include pages about applications or tools relating to schema.org, such as search engines or plug-ins.  Please refer to other resources.)
 
 [External enumerations](http://www.seoskeptic.com/schema-org-enumerations/)  How to use external enumerations (or controlled vocabulary values that are specified with a URI).  An important and useful concept by Aaron Bradley.
 
