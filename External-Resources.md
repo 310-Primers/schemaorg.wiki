@@ -1,4 +1,4 @@
-Some resources **posted elsewhere** relating to the Schema.org vocabulary. These pages go into more depth about how to use the Schema.org vocabulary. (Note: Linked resource do not include pages about applications or tools relating to Schema.org, such as search engines or plug-ins.  For advice on such topics, please refer to other resources such as [Stackoverflow](https://stackoverflow.com/questions/tagged/schema.org).
+Some resources **posted elsewhere** relating to the Schema.org vocabulary. These pages go into more depth about how to use the Schema.org vocabulary. (Note: Linked resource do not include pages about applications or tools relating to Schema.org, such as search engines or plug-ins.  For advice on such topics, please refer to other resources such as [Stackoverflow](https://stackoverflow.com/questions/tagged/schema.org).)
 
 * [External enumerations](http://www.seoskeptic.com/schema-org-enumerations/)  How to use external enumerations (or controlled vocabulary values that are specified with a URI).  An important and useful concept, explained by Aaron Bradley.
 
