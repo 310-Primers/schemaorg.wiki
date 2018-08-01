@@ -1,9 +1,9 @@
-Some resources posted elsewhere relating to the schema.org vocabulary. These pages that go into more depth about how to use the schema.org vocabulary (Note: linked resource do not include pages about applications or tools relating to schema.org, such as search engines or plug-ins.  Please refer to other resources such as [Stackoverflow](https://stackoverflow.com/questions/tagged/schema.org).
+Some resources posted elsewhere relating to the schema.org vocabulary. These pages that go into more depth about how to use the schema.org vocabulary. (Note: Linked resource do not include pages about applications or tools relating to schema.org, such as search engines or plug-ins.  For advice on such topics, please refer to other resources such as [Stackoverflow](https://stackoverflow.com/questions/tagged/schema.org).
 
-[External enumerations](http://www.seoskeptic.com/schema-org-enumerations/)  How to use external enumerations (or controlled vocabulary values that are specified with a URI).  An important and useful concept by Aaron Bradley.
+[External enumerations](http://www.seoskeptic.com/schema-org-enumerations/)  How to use external enumerations (or controlled vocabulary values that are specified with a URI).  An important and useful concept, explained by Aaron Bradley.
 
 [Should you use a Corporation Type or a Local Business Type?](https://dataliberate.com/2017/09/15/schema-org-describing-global-corporations-local-cafes-and-everything-in-between/)  A common question, answered by Richard Wallis.
 
-[Structured data for data set landing pages](https://github.com/earthcubearchitecture-project418/p418Docs/blob/master/publishing.md) A discussion of how to use schema.org vocabulary to specify data sets, by Douglas Fils - @fils 
+[Structured data for data set landing pages](https://github.com/earthcubearchitecture-project418/p418Docs/blob/master/publishing.md) A discussion of how to use schema.org vocabulary to specify data sets, contributed by Douglas Fils - @fils 
 
  
