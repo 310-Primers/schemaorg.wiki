@@ -1,7 +1,14 @@
 To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a point of view, or Opinions about a Topic, you can use any of the following:
 
 1. Direct usage of https://pending.schema.org/OpinionNewsArticle
-
+```json
+{
+    "@context": "http://schema.org",
+    "@type": "OpinionNewsArticle",
+    "author": "John Doe",
+    "name": "Why I think Global Warning isn't that warm of an Idea"
+}
+```
 2. Use articleSection
 ```json
 {
