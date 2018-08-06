@@ -1,4 +1,4 @@
-To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a point of view, or Opinions about a Topic, you can use https://schema.org/articleSection or just use https://schema.org/additionalType and use any of the following:
+To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a point of view, or Opinions about a Topic, you can use any of the following:
 
 1. Direct usage of https://pending.schema.org/OpinionNewsArticle
 
