@@ -6,7 +6,7 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
     "@context": "http://schema.org",
     "@type": "OpinionNewsArticle",
     "author": "John Doe",
-    "name": "Why I think Global Warning isn't that warm of an Idea"
+    "name": "Why I think Global Warming isn't that warm of an Idea"
 }
 ```
 2. Use articleSection
@@ -20,7 +20,7 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
         "name": "Opinion Editorial"
     },
     "author": "John Doe",
-    "name": "Why I think Global Warning isn't that warm of an Idea"
+    "name": "Why I think Global Warming isn't that warm of an Idea"
 }
 ```
 3. Use additionalType
@@ -30,7 +30,7 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
     "@type": "Article",
     "additionalType":"https://www.wikidata.org/wiki/Q2602337",
     "author": "John Doe",
-    "name": "Why I think Global Warning isn't that warm of an Idea"
+    "name": "Why I think Global Warming isn't that warm of an Idea"
 } 
 ```
 4. Some folks just classify very simply but with some ambiguity using a Text string and https://schema.org/genre :
@@ -40,6 +40,6 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
     "@type": "Article",
     "genre":"Op-Ed",
     "author": "John Doe",
-    "name": "Why I think Global Warning isn't that warm of an Idea"
+    "name": "Why I think Global Warming isn't that warm of an Idea"
 } 
 ```
