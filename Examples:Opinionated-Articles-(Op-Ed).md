@@ -28,7 +28,7 @@ Some folks just classify very simply but with some ambiguity using a Text string
 {
     "@context": "http://schema.org",
     "@type": "Article",
-    "genre":"OpEd",
+    "genre":"Op-Ed",
     "author": "John Doe",
     "name": "Why I think Global Warning isn't that warm of an Idea"
 } 
