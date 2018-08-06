@@ -1,5 +1,8 @@
-To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a point of view, or Opinions about a Topic, you can use https://schema.org/articleSection or just use https://schema.org/additionalType and do either of the following:
+To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a point of view, or Opinions about a Topic, you can use https://schema.org/articleSection or just use https://schema.org/additionalType and use any of the following:
 
+1. Direct usage of https://pending.schema.org/OpinionNewsArticle
+
+2. Use articleSection
 ```json
 {
     "@context": "http://schema.org",
@@ -12,8 +15,9 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
     "author": "John Doe",
     "name": "Why I think Global Warning isn't that warm of an Idea"
 }
-
-
+```
+3. Use additionalType
+```json
 {
     "@context": "http://schema.org",
     "@type": "Article",
@@ -22,8 +26,7 @@ To classify Op-Ed's, Opinionated Articles, or Articles that are biased with a po
     "name": "Why I think Global Warning isn't that warm of an Idea"
 } 
 ```
-
-Some folks just classify very simply but with some ambiguity using a Text string and https://schema.org/genre :
+4. Some folks just classify very simply but with some ambiguity using a Text string and https://schema.org/genre :
 ```json
 {
     "@context": "http://schema.org",
