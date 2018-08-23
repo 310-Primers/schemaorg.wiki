@@ -10,5 +10,5 @@ When creating a new Wiki page for this list, prefix the Title with "Examples:"
 1. [[Examples:Opinionated Articles (Op-Ed)]]
 ## Events
 1. ...
-## Businesses
-1. ...
+## NEEDED EXAMPLES REQUESTED BY THE COMMUNITY
+1. Physical Map of the Earth (versus) Online Map of the Earth
