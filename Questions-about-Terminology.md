@@ -18,13 +18,13 @@ The schema.org community welcomes requests submitted in GitHub to improve the de
 
 As a general practice, schema.org does not rename properties unless the current naming is found to be causing widespread problems and mis-use.  Because current  properties are widely deployed in existing IT systems, it is disruptive to rename these properties, and so this is only done in exceptional circumstances.
 
-## Why Entity names are sometimes not fully Self-Describing
+## Why naming conventions for entity may sometimes be inconsistent or not fully self-describing
 
-The schema.org community tries to name entities clearly, where the name of the entity unambiguously describes the scope of the entity. In some cases, however, entity names can be understood in different ways by different developers.  Developers should always check the definition of the entity to ensure they understand the intent of the entity correctly.
+The schema.org community tries to name entities clearly, where the name of the entity unambiguously describes the scope of the entity. In some cases, however, names of entities can be understood in different ways by different developers.  Developers should always check the documentation for the entity to ensure they understand the intent of the entity correctly.
 
 One of the downsides to schema.org's flat namespace is we sometimes have name collisions and need to name new types differently than we would like.
 
-A community member posted a question concerning which entities to use relating to radio stations.  The domain of radio stations can involve different dimensions, such as the broadcasting organization, the broadcasting frequency, the broadcasting network, etc.  The names used to describe radio broadcasting-related entities reflect the organic evolution of the vocabulary, and the desire to balance  backward compatibility with earlier releases and harmonization with similar kinds of entities elsewhere in the vocabulary. 
+A community member posted a question concerning the names used for entities relating to radio stations, some of which seemed unclear. The domain of radio stations can involve different dimensions, such as the broadcasting organization, the broadcasting frequency, the broadcasting network, etc.  The names used to describe radio broadcasting-related entities reflect the organic evolution of the schema.org vocabulary, and the desire to balance backward-compatibility with earlier releases and harmonization with similar kinds of entities elsewhere in the vocabulary.  
 
 http://schema.org/RadioStation is one of the early entity types. It is the Organization running the business (although it doesn't explicitly indicate that it refers to an Organization). Unfortunately, we are stuck with this entity name as sites on the web use it.
 
