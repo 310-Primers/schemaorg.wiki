@@ -18,7 +18,7 @@ The schema.org community welcomes requests submitted in GitHub to improve the de
 
 As a general practice, schema.org does not rename properties unless the current naming is found to be causing widespread problems and mis-use.  Because current  properties are widely deployed in existing IT systems, it is disruptive to rename these properties, and so this is only done in exceptional circumstances.
 
-## Why naming conventions for entity may sometimes be inconsistent or not fully self-describing
+## Why naming conventions for an entity may sometimes be inconsistent or not fully self-describing
 
 The schema.org community tries to name entities clearly, where the name of the entity unambiguously describes the scope of the entity. In some cases, however, names of entities can be understood in different ways by different developers.  Developers should always check the documentation for the entity to ensure they understand the intent of the entity correctly.
 
