@@ -7,6 +7,6 @@ Some resources **posted elsewhere** relating to the Schema.org vocabulary. These
 * [Structured data for data set landing pages](https://github.com/earthcubearchitecture-project418/p418Docs/blob/master/publishing.md) A discussion of how to use Schema.org vocabulary to specify data sets, contributed by Douglas Fils - @fils 
 
 * [How to use Role](https://dataliberate.com/2015/04/15/the-role-of-role-in-schema-org/) Examples and advice from Richard Wallis about using Role to provide additional information about a relationship or property. Includes a discussion of using Role together with properties defined in other vocabularies.
-* Guidelines for publishing structured metadata on the Web (https://zenodo.org/record/5727048#.YaSw19BBy70)
+* [Guidelines for publishing structured metadata on the Web] (https://zenodo.org/record/5727048#.YaSw19BBy70) - RDA Research Metadata Schemas WG
 
  
